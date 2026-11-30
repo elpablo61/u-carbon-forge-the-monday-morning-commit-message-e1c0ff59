@@ -1,0 +1,1 @@
+{"description":"The Monday Morning Commit Message — one sentence, in the voice of a git commit message, explaining why production broke on Monday morning.","license":"MIT","main":"main.ts","name":"monday-morning-commit-message","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
